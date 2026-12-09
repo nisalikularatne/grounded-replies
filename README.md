@@ -25,8 +25,10 @@ pip install git+https://github.com/nisalikularatne/grounded-replies
 from grounded_replies import Lookup, check_grounding
 
 lookups = [
-    Lookup(tool="get_order", result={"order_number": 4417, "total": "59.00",
-                                     "estimated_delivery": "2026-12-11"}),
+    Lookup(
+        tool="get_order",
+        result={"order_number": 4417, "total": "59.00", "estimated_delivery": "2026-12-11"},
+    ),
 ]
 
 result = check_grounding(
