@@ -16,7 +16,7 @@ Your agent calls tools, gets real data, and drafts a reply. Most of the time the
 Not on PyPI yet. Install from GitHub:
 
 ```bash
-pip install git+https://github.com/<your-username>/grounded-replies
+pip install git+https://github.com/nisalikularatne/grounded-replies
 ```
 
 ## Use
